@@ -1,0 +1,11 @@
+
+
+
+#center {
+  display: flex;
+  flex-direction: row;
+  place-content: start;
+  place-items: start;
+ padding:10px;
+}
+
